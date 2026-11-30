@@ -1,0 +1,27 @@
+{
+  "name": "holocall",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A video call you can look into: one webcam → a rotoscoped, face-mesh-shaped live 3D you, in front of your own room.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Andrew Freire",
+  "scripts": {
+    "dev": "vite",
+    "dev:lan": "vite --host --mode lan",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "dependencies": {
+    "@mediapipe/tasks-vision": "1.2.3",
+    "holopane": "github:AndyFreire/holopane",
+    "onnxruntime-web": "1.31.0-dev.20260914-8d85527a0",
+    "peerjs": "^1.5.5",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-basic-ssl": "^2.3.0",
+    "vite": "^8.4.0"
+  }
+}

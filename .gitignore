@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+.vite/
+
+# The two base meshes stay out of the repo: the app uses only the fitted copy in
+# src/sender/headModel.js (see assets/README.md and the credits).
+assets/MaleHead.obj
+assets/MaleBust.obj
